@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Redirecting...</title>
+  <script>
+    // Your Google Apps Script survey link
+    const surveyLink = "https://script.google.com/macros/s/AKfycbyu1FUZCiMO26BbrO1aMkEKQ9ked-nTdJV99gI-srqvFTmEprioUJp1GFs55aqrlmi3/exec";
+
+    // Optional: pass a token if needed for randomisation
+    const urlParams = new URLSearchParams(window.location.search);
+    const token = urlParams.get('token'); 
+
+    // Redirect to survey
+    if (token) {
+      window.location.href = surveyLink + "?token=" + token;
+    } else {
+      window.location.href = surveyLink;
+    }
+  </script>
+</head>
+<body>
+  <p>Redirecting to the survey…</p>
+</body>
+</html>
